@@ -81,6 +81,9 @@ and pygame library.
 * ### [Rotate Dash](https://github.com/pyGuru123/Python-Games/tree/master/Rotate%20Dash)
 	> Rotate Dash is a simple hypercasual game written using pygame library.
 
+* ### [Running Man](https://github.com/pyGuru123/Python-Game/tree/Running%20Man)
+	> A Running Man game with personalised animations written using pygame library. 
+
 * ### [Tetris](https://github.com/pyGuru123/Python-Games/tree/master/Tetris)
 	> Tetris is a tetris clone made using python and pygame.
 
